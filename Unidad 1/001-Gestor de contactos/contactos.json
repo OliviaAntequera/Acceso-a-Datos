@@ -1,0 +1,17 @@
+[
+    {
+        "nombre": "Juan",
+        "apellidos": "Lopez",
+        "telefono": "5325345"
+    },
+    {
+        "nombre": "Maria",
+        "apellidos": "Garcia",
+        "telefono": "612345678"
+    },
+    {
+        "nombre": "Pedro",
+        "apellidos": "Sanchez",
+        "telefono": "698765432"
+    }
+]
